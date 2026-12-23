@@ -1,289 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ascendrix Studio Privacy Policy</title>
-  <meta name="description" content="Privacy Policy for Ascendrix Studio and its applications.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #0b0d12;
-      --bg-soft: #11141b;
-      --surface: #151922;
-      --border: #232a36;
-      --text: #e6e9ef;
-      --text-dim: #9aa3b2;
-      --heading: #ffffff;
-      --accent: #7c8cff;
-      --accent-soft: rgba(124, 140, 255, 0.12);
-      --radius: 12px;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ascendrix Studio Privacy Policy</title>
+<meta name="description" content="Privacy Policy for Vice Miami and Title Shot VR Boxing by Ascendrix Studio.">
+<link rel="canonical" href="https://ascendrixstudio.github.io/privacy-policy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ascendrix Studio">
+<meta property="og:title" content="Ascendrix Studio Privacy Policy">
+<meta property="og:description" content="Privacy Policy for Vice Miami and Title Shot VR Boxing by Ascendrix Studio.">
+<meta property="og:url" content="https://ascendrixstudio.github.io/privacy-policy/">
+<meta property="og:image" content="https://ascendrixstudio.github.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2320c9">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Anybody;src:url(/assets/anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:Hanken;src:url(/assets/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
-    * { box-sizing: border-box; }
+:root{
+  --ultra:#2320c9; --ink:#12123f; --mute:#54567c; --line:#d6d8ee; --mist:#eff0fb; --paper:#fff; --sun:#ffcb3d;
+  --c:var(--ultra);
+  --display:Anybody,"Arial Black",sans-serif;
+  --body:Hanken,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:min(1240px,100% - 48px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--ultra);text-underline-offset:.18em}
+h1,h2,h3{font-family:var(--display);font-stretch:118%;line-height:1.06;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5.4vw,4.5rem);font-weight:800}
+h2{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:750}
+h3{font-size:1.2rem;font-weight:700;font-stretch:108%;letter-spacing:-.01em;line-height:1.25}
+p{margin:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:9;background:var(--sun);color:var(--ink);padding:10px 16px}
 
-    html { scroll-behavior: smooth; }
+/* header */
+.top{background:var(--c);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font:750 1.1rem/1 var(--display);font-stretch:115%;letter-spacing:-.01em;white-space:nowrap}
+.brand svg{width:38px;height:auto;flex:none}
+.top nav{display:flex;gap:clamp(16px,2.6vw,34px)}
+.top nav a{color:#fff;text-decoration:none;font-weight:550;padding:10px 0}
+.top nav a:hover,.top nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      font-size: 16px;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
+.btn{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:6px;line-height:1.3}
+.btn:hover{background:#ffdb78}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
 
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+/* home hero: a room of screens seen from the centre */
+.hero{background:var(--ultra);color:#fff;overflow:hidden;padding:clamp(28px,4.5vw,60px) 0 44px}
+.hero .intro{display:grid;grid-template-columns:1.35fr 1fr;gap:28px 64px;align-items:end}
+.hero .intro p{font-size:1.2rem;line-height:1.5;margin-bottom:24px;max-width:44ch}
+.room{position:relative;height:var(--room-h,440px);margin-top:20px;cursor:grab;touch-action:pan-y;user-select:none;overflow:hidden}
+.room.drag{cursor:grabbing}
+.ring{position:absolute;left:50%;top:50%;transform-style:preserve-3d;will-change:transform}
+.ring a{position:absolute;display:block;width:640px;height:360px;left:-320px;top:-180px;background:#17159a}
+.ring img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.facing{display:flex;align-items:center;justify-content:center;gap:18px;min-height:52px}
+.facing a{color:#fff;font:700 1.15rem/1.2 var(--display);font-stretch:112%;min-width:min(420px,56vw);text-align:center}
+.facing button{width:48px;height:48px;border:2px solid #fff;border-radius:50%;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}
+.facing button:hover{background:#fff;color:var(--ultra)}
+.facing svg{width:18px}
 
-    .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+/* catalogue */
+.group{padding:clamp(52px,7vw,96px) 0 0}
+.group:last-of-type{padding-bottom:clamp(56px,8vw,104px)}
+.group>.wrap>header{display:grid;grid-template-columns:1fr 1fr;gap:12px 64px;align-items:end;margin-bottom:28px;padding-top:22px;border-top:3px solid var(--ink)}
+.group header p{color:var(--mute);max-width:52ch}
+.game{display:block;color:inherit;text-decoration:none}
+.game img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.game h3{margin:16px 0 6px}
+.game p{color:var(--mute);max-width:46ch}
+.game:hover h3{text-decoration:underline;text-decoration-thickness:2px}
+.lead{display:grid;grid-template-columns:1.75fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.lead h3{font-size:clamp(1.5rem,2.6vw,2.2rem);margin-top:0}
+.lead p{font-size:1.1rem}
+.row{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:36px clamp(20px,2.6vw,36px)}
+.lead + .row{margin-top:40px}
 
-    .container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
+.know{background:var(--mist);padding:clamp(56px,7vw,96px) 0}
+.know .wrap{display:grid;grid-template-columns:1fr 1.35fr;gap:40px 72px}
+.know h2 + p{margin-top:18px;max-width:46ch}
+dl{margin:0}
+.facts div{display:grid;grid-template-columns:minmax(120px,.42fr) 1fr;gap:20px;padding:14px 0;border-top:1px solid var(--line)}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{font-weight:700}
+.facts dd{margin:0;color:var(--mute)}
+.contact{padding:clamp(56px,7vw,96px) 0}
+.contact p{max-width:56ch;margin:16px 0 22px}
+.mail{font:750 clamp(1.05rem,3.3vw,2.3rem)/1.2 var(--display);font-stretch:108%;letter-spacing:-.02em;overflow-wrap:anywhere}
 
-    /* Header — company name only */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(11, 13, 18, 0.85);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-    .site-header .container {
-      height: 64px;
-      display: flex;
-      align-items: center;
-    }
-    .brand {
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      color: var(--heading);
-    }
+/* game page */
+.ghead{background:var(--c);color:#fff;padding:clamp(16px,3vw,40px) 0 0}
+.ghead .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:32px clamp(32px,5vw,72px);align-items:center}
+.ghead h1{font-size:clamp(2rem,4.1vw,3.5rem)}
+.ghead p{font-size:1.2rem;line-height:1.5;margin:20px 0 28px;max-width:40ch}
+.ghead img{width:100%;border-radius:4px;margin-bottom:-56px;position:relative}
+.gbody{padding:clamp(104px,11vw,136px) 0 72px}
+.gbody .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:48px clamp(40px,6vw,88px);align-items:start}
+.prose>p{max-width:66ch;margin-top:16px}
+.prose>p.open{font-size:1.25rem;line-height:1.5;margin-top:0}
+.prose h2{margin-top:44px;font-size:clamp(1.4rem,2.2vw,1.8rem)}
+.prose h2 + p{margin-top:12px}
+.prose ul{max-width:66ch;padding-left:1.15em;margin:14px 0 0}
+.prose li{margin:7px 0}
+.prose li::marker{color:var(--c)}
+aside h2{font-size:1.25rem;margin-bottom:16px}
+aside .note{color:var(--mute);font-size:.95rem;margin:16px 0 0}
+.shots{padding-bottom:72px}
+.shots .wrap{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:20px}
+.shots img{width:100%;border-radius:4px}
+.more{background:var(--mist);padding:64px 0 80px}
+.more h2{margin-bottom:28px}
 
-    /* Hero */
-    .doc-hero {
-      padding: 64px 0 40px;
-      border-bottom: 1px solid var(--border);
-    }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-    .doc-hero h1 {
-      font-size: clamp(1.9rem, 4vw, 2.8rem);
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      color: var(--heading);
-      margin: 18px 0 14px;
-    }
-    .lead {
-      max-width: 760px;
-      color: var(--text-dim);
-      font-size: 1.05rem;
-      margin: 0 0 28px;
-    }
-    .doc-meta {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      font-size: 0.85rem;
-    }
-    .doc-meta > div {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 12px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      min-width: 0;
-    }
-    .doc-meta .k { color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; }
-    .doc-meta .v { color: var(--text); overflow-wrap: anywhere; }
+/* policies */
+.phead{background:var(--c);color:#fff;padding:clamp(28px,4vw,56px) 0 clamp(40px,5vw,64px)}
+.phead h1{font-size:clamp(2rem,4.4vw,3.5rem);max-width:20ch}
+.phead p{margin-top:18px;max-width:64ch;font-size:1.1rem}
+.phead a{color:#fff}
+.policy{padding:56px 0 88px}
+.policy>.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px 72px;align-items:start}
+.toc{position:sticky;top:28px;font-size:.98rem}
+.toc ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.toc a{display:block;padding:7px 0 7px 16px;color:var(--mute);text-decoration:none}
+.toc a:hover{color:var(--ink);text-decoration:underline}
+.legal{max-width:70ch}
+.legal section{scroll-margin-top:24px}
+.legal section + section{margin-top:48px}
+.legal h2{font-size:1.55rem;margin-bottom:14px}
+.legal h3{margin:26px 0 8px}
+.legal p{margin:0 0 14px}
+.legal ul{margin:0 0 14px;padding-left:1.15em}
+.legal li{margin:8px 0}
+.legal li::marker{color:var(--ultra)}
+.legal .callout{background:var(--mist);padding:20px 24px 8px;margin-bottom:18px;border-radius:4px}
+.plist{list-style:none;margin-block:0;padding:0}
+.plist a{display:grid;grid-template-columns:128px 1fr auto;gap:24px;align-items:center;padding:14px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.plist li:last-child a{border-bottom:1px solid var(--line)}
+.plist img{width:128px;aspect-ratio:16/9;object-fit:cover;border-radius:3px}
+.plist strong{font:700 1.15rem/1.25 var(--display);font-stretch:108%}
+.plist span{color:var(--ultra);text-decoration:underline;text-underline-offset:.18em}
+.plist a:hover strong{text-decoration:underline}
 
-    /* Layout */
-    .layout {
-      display: grid;
-      grid-template-columns: 240px 1fr;
-      gap: 48px;
-      padding: 48px 0 80px;
-    }
+.foot{background:var(--ink);color:#fff;padding:48px 0}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 28px}
+.foot a{color:#fff}
+.foot small{flex-basis:100%;font-size:.92rem;color:#c3c4e6;max-width:90ch}
 
-    nav.index {
-      position: sticky;
-      top: 88px;
-      align-self: start;
-    }
-    nav.index h2 {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--text-dim);
-      margin: 0 0 12px;
-    }
-    nav.index ol { list-style: none; margin: 0; padding: 0; }
-    nav.index li { margin: 0; }
-    nav.index a {
-      display: flex;
-      gap: 10px;
-      align-items: baseline;
-      padding: 7px 12px;
-      border-radius: 8px;
-      color: var(--text-dim);
-      font-size: 0.9rem;
-      border-left: 2px solid transparent;
-    }
-    nav.index a:hover { background: var(--bg-soft); color: var(--text); text-decoration: none; }
-    nav.index a.active {
-      color: var(--heading);
-      background: var(--accent-soft);
-      border-left-color: var(--accent);
-    }
-    nav.index .idx { color: var(--accent); font-size: 0.8rem; }
-
-    /* Content */
-    .content section {
-      padding: 8px 0 32px;
-      margin-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-      scroll-margin-top: 88px;
-    }
-    .content section:last-child { border-bottom: none; }
-    .content h2 {
-      font-size: 1.5rem;
-      color: var(--heading);
-      letter-spacing: -0.01em;
-      margin: 0 0 16px;
-      display: flex;
-      align-items: baseline;
-      gap: 14px;
-    }
-    .content h2 .num {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 0.9rem;
-      color: var(--accent);
-    }
-    .content h3 {
-      font-size: 1.05rem;
-      color: var(--heading);
-      margin: 24px 0 8px;
-    }
-    .content p { margin: 0 0 14px; }
-    .content ul { padding-left: 20px; margin: 0 0 14px; }
-    .content li { margin-bottom: 8px; }
-    .content li::marker { color: var(--accent); }
-    .content strong { color: var(--heading); font-weight: 600; }
-
-    .callout {
-      background: var(--accent-soft);
-      border: 1px solid rgba(124, 140, 255, 0.35);
-      border-left-width: 3px;
-      border-radius: var(--radius);
-      padding: 16px 20px;
-      margin: 0 0 16px;
-    }
-    .callout p:last-child { margin-bottom: 0; }
-
-    .contact-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
-      margin-top: 16px;
-      padding: 16px 20px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-    .contact-strip .label {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-dim);
-    }
-    .contact-strip a { overflow-wrap: anywhere; font-weight: 500; }
-
-    /* Footer */
-    .site-footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 0;
-      color: var(--text-dim);
-      font-size: 0.85rem;
-    }
-
-    @media (max-width: 860px) {
-      .container { padding: 0 16px; }
-      .layout { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
-      nav.index { position: static; }
-      .doc-hero { padding: 40px 0 32px; }
-    }
-  </style>
+@media (max-width:900px){
+  .hero .intro,.group>.wrap>header,.lead,.know .wrap,.ghead .wrap,.gbody .wrap,.policy>.wrap{grid-template-columns:minmax(0,1fr)}
+  .row{grid-template-columns:repeat(min(var(--n),2),1fr)}
+  .toc{position:static}
+  .ghead .wrap{gap:12px}
+}
+@media (max-width:600px){
+  :root{--wrap:min(1240px,100% - 36px)}
+  .row,.shots .wrap{grid-template-columns:1fr}
+  .top .wrap{flex-wrap:wrap;gap:0 24px;padding:14px 0 8px}
+  .plist a{grid-template-columns:96px 1fr;gap:4px 16px}
+  .plist img{width:96px;grid-row:span 2}
+  .facing{gap:10px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top nav,.toc,.foot nav{display:none}}
+</style>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="container">
-    <span class="brand">Ascendrix Studio</span>
-  </div>
-</header>
-
-<div class="container">
-
-  <div class="doc-hero" id="top">
-    <span class="eyebrow">Privacy Policy</span>
-    <h1>How Ascendrix Studio handles your data</h1>
-    <p class="lead">
-      This Privacy Policy explains how Ascendrix Studio ("Ascendrix Studio", "we", "us", or "our") collects,
-      uses, discloses, and safeguards information when you play our games, use our applications,
-      or otherwise interact with our services (collectively, the "Services"), including the online
-      multiplayer, voice chat and friends features of Vice Miami.
-    </p>
-    <div class="doc-meta mono">
-      <div><span class="k">Last updated</span><span class="v">October 24, 2026</span></div>
-      <div><span class="k">Applies to</span><span class="v">All Ascendrix Studio apps &amp; games</span></div>
-      <div><span class="k">Contact</span><span class="v"><a href="mailto:ascendrixstudio1@gmail.com">ascendrixstudio1@gmail.com</a></span></div>
-    </div>
-  </div>
-
-  <div class="layout">
-    <nav class="index" aria-label="Table of contents">
-      <h2>Index</h2>
-      <ol>
-        <li><a href="#information-we-collect"><span class="idx mono">01</span><span>Information We Collect</span></a></li>
-        <li><a href="#online-features"><span class="idx mono">02</span><span>Online Play, Voice Chat &amp; Friends</span></a></li>
-        <li><a href="#platform-data"><span class="idx mono">03</span><span>Meta Horizon Platform Data</span></a></li>
-        <li><a href="#how-we-use"><span class="idx mono">04</span><span>How We Use Your Information</span></a></li>
-        <li><a href="#disclosure"><span class="idx mono">05</span><span>Disclosure Of Information</span></a></li>
-        <li><a href="#retention"><span class="idx mono">06</span><span>Data Retention</span></a></li>
-        <li><a href="#deletion"><span class="idx mono">07</span><span>Deleting Your Data</span></a></li>
-        <li><a href="#your-rights"><span class="idx mono">08</span><span>Your Rights &amp; Choices</span></a></li>
-        <li><a href="#security"><span class="idx mono">09</span><span>Security</span></a></li>
-        <li><a href="#children"><span class="idx mono">10</span><span>Children's Privacy</span></a></li>
-        <li><a href="#changes"><span class="idx mono">11</span><span>Changes To This Policy</span></a></li>
-        <li><a href="#contact"><span class="idx mono">12</span><span>Contact Us</span></a></li>
-      </ol>
-    </nav>
-
-    <main class="content">
-
-      <section id="information-we-collect">
-        <h2><span class="num">01</span>Information We Collect</h2>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 48 30" aria-hidden="true"><path fill="#ffcb3d" d="M7 0h34a7 7 0 0 1 7 7v16a7 7 0 0 1-7 7h-7.500L24 14 14.500 30H7a7 7 0 0 1-7-7V7a7 7 0 0 1 7-7z"/></svg>Ascendrix Studio</a>
+<nav aria-label="Main"><a href="/#games">Games</a><a href="/privacy" aria-current="page">Privacy</a><a href="/#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<div class="phead"><div class="wrap"><h1>How Ascendrix Studio handles your data</h1><p>This Privacy Policy explains how Ascendrix Studio ("Ascendrix Studio", "we", "us", or "our") collects, uses, discloses, and safeguards information when you play the games listed below, use our applications, or otherwise interact with our services (collectively, the "Services"), including the online multiplayer, voice chat and friends features of Vice Miami.</p>
+<p>Applies to: <a href="/vice-miami">Vice Miami</a> and <a href="/title-shot">Title Shot VR Boxing</a>. Our other games have <a href="/privacy">their own policies</a>.</p><p>Last updated: December 23, 2026</p></div></div><div class="policy"><div class="wrap"><nav class="toc" aria-label="On this page"><ol><li><a href="#information-we-collect">Information We Collect</a></li><li><a href="#online-features">Online Play, Voice Chat &amp; Friends</a></li><li><a href="#platform-data">Meta Horizon Platform Data</a></li><li><a href="#how-we-use">How We Use Your Information</a></li><li><a href="#disclosure">Disclosure Of Information</a></li><li><a href="#retention">Data Retention</a></li><li><a href="#deletion">Deleting Your Data</a></li><li><a href="#your-rights">Your Rights &amp; Choices</a></li><li><a href="#security">Security Of Your Information</a></li><li><a href="#children">Children&#x27;s Privacy</a></li><li><a href="#changes">Changes To This Policy</a></li><li><a href="#contact">Contact Us</a></li></ol></nav><div class="legal"><section id="information-we-collect"><h2>Information We Collect</h2>
         <p>We collect information in the following ways when you use our Services:</p>
         <h3>Information you provide to us</h3>
         <ul>
@@ -307,10 +208,7 @@
           Our applications do not include any analytics, advertising, or crash-reporting software, we do not
           collect your location, and we do not build profiles of our players.
         </p>
-      </section>
-
-      <section id="online-features">
-        <h2><span class="num">02</span>Online Play, Voice Chat &amp; Friends</h2>
+      </section><section id="online-features"><h2>Online Play, Voice Chat &amp; Friends</h2>
         <p>
           The online features of Vice Miami are provided through <strong>Unity Gaming Services</strong>, operated
           by Unity Technologies, which acts as our service provider. These features are used only if you choose
@@ -349,10 +247,7 @@
           described in the
           <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a>.
         </p>
-      </section>
-
-      <section id="platform-data">
-        <h2><span class="num">03</span>Meta Horizon Platform Data</h2>
+      </section><section id="platform-data"><h2>Meta Horizon Platform Data</h2>
         <p>
           Our applications are distributed through the Meta Horizon Store and use Meta platform features.
           Where you use our Services on a Meta device or through a Meta account, we access the following
@@ -378,10 +273,7 @@
           it does not give us your identity or any personal data, and no identifier is read, stored, or
           transmitted to us as part of it.
         </p>
-      </section>
-
-      <section id="how-we-use">
-        <h2><span class="num">04</span>How We Use Your Information</h2>
+      </section><section id="how-we-use"><h2>How We Use Your Information</h2>
         <p>We use the information we collect to:</p>
         <ul>
           <li>Connect you with other players in online rooms, show your player name and character to them, and run the shared match.</li>
@@ -393,10 +285,7 @@
           <li>Comply with applicable legal obligations and enforce our terms.</li>
         </ul>
         <p>We do not use your information for advertising, and we do not sell your personal information.</p>
-      </section>
-
-      <section id="disclosure">
-        <h2><span class="num">05</span>Disclosure Of Information</h2>
+      </section><section id="disclosure"><h2>Disclosure Of Information</h2>
         <p>We do not sell your personal information. We may share information only in the following circumstances:</p>
         <ul>
           <li><strong>Other players</strong> — when you play online, the players in your room see your player name and character and hear your voice while your microphone is on. Your friends see your player name and online status.</li>
@@ -406,10 +295,7 @@
           <li><strong>Legal requirements</strong> — when required to comply with applicable law, regulation, legal process, or a valid governmental request.</li>
           <li><strong>Business transfers</strong> — in connection with a merger, acquisition, or sale of assets, subject to this Privacy Policy.</li>
         </ul>
-      </section>
-
-      <section id="retention">
-        <h2><span class="num">06</span>Data Retention</h2>
+      </section><section id="retention"><h2>Data Retention</h2>
         <p>
           We hold very little data, and we state plainly how long each kind is kept:
         </p>
@@ -426,10 +312,7 @@
           Where you ask us to delete your data, we act on that request regardless of how long we would
           otherwise have kept it. See <a href="#deletion">Deleting Your Data</a> below.
         </p>
-      </section>
-
-      <section id="deletion">
-        <h2><span class="num">07</span>Deleting Your Data</h2>
+      </section><section id="deletion"><h2>Deleting Your Data</h2>
         <div class="callout">
           <p>
             <strong>Every user may request deletion of their personal data, at any time, free of charge,
@@ -462,10 +345,7 @@
           us. We will delete our own copies of your data; to remove records held by the store itself, please
           contact the store operator directly.
         </p>
-      </section>
-
-      <section id="your-rights">
-        <h2><span class="num">08</span>Your Rights &amp; Choices</h2>
+      </section><section id="your-rights"><h2>Your Rights &amp; Choices</h2>
         <p>
           You can choose not to use Online Mode, in which case none of the online data described above is
           processed. When you do play online, you can turn your microphone off at any time, refuse microphone
@@ -482,20 +362,14 @@
           30 days. Where local law grants you additional rights beyond those described here, those rights
           also apply to you — nothing in this policy is intended to limit them.
         </p>
-      </section>
-
-      <section id="security">
-        <h2><span class="num">09</span>Security Of Your Information</h2>
+      </section><section id="security"><h2>Security Of Your Information</h2>
         <p>
           We implement reasonable administrative, technical, and physical safeguards designed to protect
           your information from unauthorized access, disclosure, alteration, or destruction, and our online
           features are provided through Unity's secured services. However, no method of transmission over the
           internet or electronic storage is 100% secure, and we cannot guarantee absolute security.
         </p>
-      </section>
-
-      <section id="children">
-        <h2><span class="num">10</span>Children's Privacy</h2>
+      </section><section id="children"><h2>Children&#x27;s Privacy</h2>
         <p>
           Our Services are not directed to children under the age of 13, and we do not knowingly collect
           personal information from children under 13. Online play and voice chat let users communicate with
@@ -504,52 +378,22 @@
           believe a child has provided us with personal information, please contact us at
           <a href="mailto:ascendrixstudio1@gmail.com">ascendrixstudio1@gmail.com</a>.
         </p>
-      </section>
-
-      <section id="changes">
-        <h2><span class="num">11</span>Changes To This Policy</h2>
+      </section><section id="changes"><h2>Changes To This Policy</h2>
         <p>
           We may update this Privacy Policy from time to time to reflect changes in our practices or for
           other operational, legal, or regulatory reasons. Any changes will take effect immediately upon
           posting the revised policy on this page, along with an updated "Last updated" date above. Your
           continued use of our Services after any changes constitutes acceptance of the revised policy.
         </p>
-      </section>
-
-      <section id="contact">
-        <h2><span class="num">12</span>Contact Us</h2>
+      </section><section id="contact"><h2>Contact Us</h2>
         <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please reach out to us:</p>
-        <div class="contact-strip">
-          <span class="label">Email</span>
-          <a href="mailto:ascendrixstudio1@gmail.com">ascendrixstudio1@gmail.com</a>
-        </div>
-      </section>
-
-    </main>
-  </div>
-</div>
-
-<footer class="site-footer">
-  <div class="container">&copy; 2026 Ascendrix Studio. All rights reserved.</div>
-</footer>
-
-<script>
-  (function(){
-    var sections = Array.prototype.slice.call(document.querySelectorAll('.content section'));
-    var links = Array.prototype.slice.call(document.querySelectorAll('nav.index a'));
-    function onScroll(){
-      var pos = window.scrollY + 140;
-      var current = sections[0];
-      sections.forEach(function(sec){
-        if(sec.offsetTop <= pos) current = sec;
-      });
-      links.forEach(function(l){
-        l.classList.toggle('active', l.getAttribute('href') === '#' + current.id);
-      });
-    }
-    window.addEventListener('scroll', onScroll, {passive:true});
-    onScroll();
-  })();
-</script>
+        <p>Email: <a href="mailto:ascendrixstudio1@gmail.com">ascendrixstudio1@gmail.com</a></p>
+      </section></div></div></div>
+</main>
+<footer class="foot"><div class="wrap">
+<a class="brand" href="/"><svg viewBox="0 0 48 30" aria-hidden="true"><path fill="#ffcb3d" d="M7 0h34a7 7 0 0 1 7 7v16a7 7 0 0 1-7 7h-7.500L24 14 14.500 30H7a7 7 0 0 1-7-7V7a7 7 0 0 1 7-7z"/></svg>Ascendrix Studio</a>
+<nav aria-label="Footer"><a href="/#games">Games</a><a href="/privacy">Privacy policies</a><a href="https://www.meta.com/en-gb/experiences/profile/9905796756176165/">Meta Quest store</a><a href="mailto:ascendrixstudio1@gmail.com">Email us</a></nav>
+<small>&copy; 2026 Ascendrix Studio. Meta Quest is a trademark of Meta Platforms, Inc. Ascendrix Studio is an independent developer and is not affiliated with Meta.</small>
+</div></footer>
 </body>
 </html>
